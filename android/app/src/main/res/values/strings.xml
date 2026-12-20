@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ВладЧат</string>
+    <string name="title_activity_main">ВладЧат</string>
+    <string name="package_name">com.vlad.chat</string>
+    <string name="custom_url_scheme">com.vlad.chat</string>
+</resources>
